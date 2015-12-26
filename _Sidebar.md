@@ -1,5 +1,6 @@
-1. [Installation](./Installation_latest)
-1.2. [Old Installation 1.0.1](./Installation.1.0.1)
+1. [Installation Latest Stable](./Installation)  
+    1. [Installation Dev](./Installation.dev)  
+    1. [Installation 1.0.1](./Installation.1.0.1)
 1. [Configuration](./Configuration)
 1. [API Documnet](./API-Documnet)
 1. [Known Issues](./Known-Issues)
