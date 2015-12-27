@@ -1,6 +1,6 @@
 #欢迎来到 aliyun-oss-adapter wiki!
 
-Aliyun-OSS-adapter是基于官方 aliyuncs/oss-sdk-php 2.0.1版SDK的封装；
+Aliyun-OSS-adapter是基于官方 aliyuncs/oss-sdk-php 的封装；
 
 安装后，就可以在laravel中这样：
 
